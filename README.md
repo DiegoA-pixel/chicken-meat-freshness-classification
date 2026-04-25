@@ -69,6 +69,7 @@ project/
 │
 ├── notebook.ipynb
 ├── README.md
+├── requirements.txt
 └── data/ (not included)
 
 ---
